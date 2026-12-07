@@ -135,6 +135,8 @@ node scripts/measure-latency.js            # latency of GET /api/tickets?limit=1
 
 ## 7. Database schema
 
+<p align="center"><img src="docs/schema.svg" alt="The five tables and their foreign keys. The race test sends 10 bookings for the same Lab 2 slot at once: the bookings_no_overlap exclusion constraint lets exactly one in (201 PENDING) and the other nine get 409 CONFLICT, This time slot is already booked." width="100%"></p>
+
 ```
 users          id, name, email (unique lower()), password_hash, role USER|ADMIN, created_at
 tickets        id, external_id UNIQUE, subject, body, auto_category, category,
@@ -157,6 +159,8 @@ Constraints worth noting:
 Columns are snake_case in the database. The API returns the exact camelCase names from the spec (`utils/mappers.js`).
 
 ## 8. API summary
+
+<p align="center"><img src="docs/checks.svg" alt="Every request passes the same checks in order: 401 not logged in, 403 wrong role, 404 path id, 403 not the owner, 400 invalid body, 404 referenced id, 409 rules or database. Example requests stop at the first failing check with the real error code and message; a valid booking reaches the handler and gets 201." width="100%"></p>
 
 Base path `/api`. Errors are always `{ "error": { "code", "message" } }`. Lists return `{ data, page, pageSize, total, totalPages }`.
 

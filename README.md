@@ -1,7 +1,7 @@
 # TriageSync
 
 <p align="center">
-  <img src="docs/hero.svg" alt="TriageSync in 3D: the React app on a laptop sends each action to the Express API on a server and PostgreSQL stores it. Import classifies tickets into category and priority, an agent changes a priority, and a lab slot is booked and comes back PENDING." width="100%">
+  <img src="docs/hero.svg" alt="TriageSync: a laptop shows the React app, a server tower shows the Express routes on its display, and PostgreSQL is a stack of metal discs. Import classifies tickets into category and priority, an agent changes a priority, and a lab slot is booked and comes back PENDING." width="100%">
 </p>
 
 **Live app:** https://triagesync.atanu.tech

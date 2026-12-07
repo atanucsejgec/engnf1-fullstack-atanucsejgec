@@ -1,7 +1,7 @@
 # TriageSync
 
 <p align="center">
-  <img src="docs/hero.svg" alt="TriageSync: imported support tickets are classified and sorted into urgent, high, medium and low lanes, and rooms, labs and equipment are booked in 30-minute slots." width="100%">
+  <img src="docs/hero.svg" alt="TriageSync in 3D: the React app on a laptop sends each action to the Express API on a server and PostgreSQL stores it. Import classifies tickets into category and priority, an agent changes a priority, and a lab slot is booked and comes back PENDING." width="100%">
 </p>
 
 **Live app:** https://triagesync.atanu.tech
